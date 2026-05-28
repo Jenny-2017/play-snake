@@ -127,7 +127,7 @@ class SnakeGame:
         
         # Draw snake
         for i, (x, y) in enumerate(self.snake):
-            color = GREEN if i == 0 else (0, 200, 0)  # Head is brighter
+            color = GREEN if i == 0 else (0, 150, 0)  # Head is bright green, body is darker green
             pygame.draw.rect(self.screen, color, 
                            (x * GRID_SIZE + 2, y * GRID_SIZE + 2, 
                             GRID_SIZE - 4, GRID_SIZE - 4))
